@@ -10,7 +10,7 @@ const app = express();
 
 app.use(
   cors({
-    origin: "https://code-vector-task-psi.vercel.app/",
+    origin: "https://code-vector-task-psi.vercel.app",
     credentials: true,
   })
 );
